@@ -32,6 +32,6 @@ Everything the app saves is on your phone. Removing a masjid deletes it; uninsta
 
 ## Changes and contact
 
-If this policy changes, the new version will appear on this page and in the app. For questions, write to the developer at the email address on the app’s store page.
+If this policy changes, the new version will appear on this page and in the app. For questions, email [simpleislamapps@gmail.com](mailto:simpleislamapps@gmail.com).
 
 *Last updated 10 December 2026*
